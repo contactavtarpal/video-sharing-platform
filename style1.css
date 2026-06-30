@@ -1,0 +1,231 @@
+a{
+    text-decoration: none;
+}
+body{
+    margin: 0;
+    padding: 0;
+    font-family:serif;
+}
+#nav{ 
+    gap: 35px;
+    display: flex;
+    margin-top: -8px;
+    position: fixed;
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    color: white;
+}
+#threeline{
+    margin-left: 30px; 
+    color: white;   
+}
+#logo{
+    margin-top: 5px;
+    margin-left: 0px;
+    height: 60px;
+    width: auto;
+}
+#search{
+    border: 1px solid rgb(146, 146, 146);
+    background-color: rgb(46, 44, 44);
+    margin-left: 30px;
+    margin-top: 15px;
+    width: 440px;
+    height: 35px;
+    color: white;
+    border-radius: 20px;
+    text-indent: 20px ;
+}
+.gap{
+    margin-top: 20px ;
+    font-size: 1.5rem;
+}
+
+#mic{
+    margin-left: -10px;
+}
+#create{
+    margin-left: 130px;
+}
+#main{
+    margin-top: 60px;
+    display: flex;
+
+}
+#leftsidebar{
+    overflow-y: auto;
+    overflow-x: hidden;
+    margin-top: -7px;
+    position: fixed;
+    scrollbar-width: thin;
+    height: 100vh;
+    width: 200px;
+    text-align: left;
+    background-color: rgb(0, 0, 0);
+}
+#rightsidebar{
+    margin-left: 90px;
+    height: 1000px;
+    width: 100%;
+    background-color: rgb(36, 32, 32);
+}
+.left{
+    text-align: left;
+    margin-left: 20px;
+    font-weight: lighter;
+    font-size: 18px;
+    margin-top: 30px;
+    color: white;
+}
+
+
+.btn{
+    margin-left: 5px;
+    border-radius: 10px;
+    font-size: medium;
+    background-color: rgb(50, 46, 46);
+    color: white;
+    border-style: none;
+    height: 30px;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    #threeline{
+        margin-left: 30px;    
+    }
+    #logo{
+        margin-top: 5px;
+        margin-left: -20px;
+        height: 60px;
+        width: auto;
+    }
+    #search{
+        border: 1px solid rgb(146, 146, 146);
+        background-color: rgb(46, 44, 44);
+        margin-left: -20px;
+        margin-top: 15px;
+        width: 300px;
+        height: 35px;
+        border-radius: 20px;
+    }
+    .gap{
+        margin-top: 20px ;
+        font-size: 1.2rem;
+    }
+
+    #mic{
+        margin-left: -10px;
+    }
+    #create{
+        margin-left: 0px;
+    }
+    .btn{
+    margin-left: 5px;
+    border-radius: 10px;
+    font-size: small;
+    background-color: rgb(50, 46, 46);
+    color: white;
+    border-style: none;
+    height: 30px;
+    font-weight: 500;
+    }
+}
+
+/* Mobile */
+@media (max-width:  480px) {
+    #threeline{
+        margin-left: 5px;    
+    }
+    #logo{
+        margin-top: 5px;
+        margin-left: -40px;
+        height: 60px;
+        width: 90px;
+    }
+    #search{
+        border: 1px solid rgb(146, 146, 146);
+        background-color: rgb(46, 44, 44);
+        margin-left: -40px;
+        margin-top: 15px;
+        width: 100px;
+        height: 35px;
+        border-radius: 20px;
+    }
+    .gap{
+        margin-top: 23px ;
+        font-size: 1.1rem;
+    }
+
+    #mic{
+        margin-left: -20px;
+    }
+    #create{
+        margin-left: 0px;
+    }
+    .btn{
+        margin-left: 5px;
+        border-radius: 10px;
+        font-size: small;
+        background-color: rgb(50, 46, 46);
+        color: white;
+        border-style: none;
+        height: 30px;
+        font-weight: 500;
+        overflow-x: scroll;
+    }
+    .left{
+        font-weight: lighter;
+        font-size: 15px;
+        margin-top: 17px;
+        color: white;
+    }
+    #leftsidebar{
+        /* margin-top: -7px; */
+        /* position: fixed; */
+        height: 60px;
+        width: 100%;
+        bottom: 0;
+        display: flex;
+        text-align: center;
+        background-color: rgb(0, 0, 0);
+        justify-content:  space-evenly;
+    }
+    #rightsidebar{
+        margin-left: 0px;
+        height: 1000px;
+        width: 100%;
+        background-color: rgb(36, 32, 32);
+    }
+        
+}
+.you{
+    margin-top: 13px;
+    font-weight: 100;
+}
+.explore{
+    margin-top: 13px;
+    font-weight: 100;
+}
+.more{
+    margin-top: 13px;
+    font-weight: 100;
+}
+#micbtn{
+    height: 40px;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    color: white;
+    border-style: none;
+    background-color: rgb(46, 44, 44);
+
+}
+#createbtn{
+    border-style: none;
+    width: 100px;
+    height: 40px;
+    border-radius: 35%;
+    font-size: 1.1rem;
+    color: white;
+    background-color: rgb(46, 44, 44);
+}
